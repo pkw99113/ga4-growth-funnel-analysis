@@ -2,9 +2,9 @@
 
 Google Merchandise Store의 GA4 이벤트 로그(약 3개월, 일 4천여 명 방문)를 BigQuery로 분석해, **신규 방문자가 구매와 재방문에 이르지 못하는 지점**을 찾고 개선 우선순위와 검증용 A/B 테스트를 설계한다.
 
-> 📄 **[분석 보고서 (REPORT.md)](REPORT.md)** · 📊 대시보드: 아래 이미지 (Tableau Public 링크 추가 예정)
+> 📄 **[분석 보고서 (REPORT.md)](REPORT.md)** · 📊 **[Tableau 대시보드](https://public.tableau.com/views/GA4GrowthFunnelAnalysis/Dashboard1?:language=en-US&:display_count=n&:origin=viz_share_link)**
 
-![Dashboard](images/09_dashboard.png)
+[![Dashboard](images/09_dashboard.png)](https://public.tableau.com/views/GA4GrowthFunnelAnalysis/Dashboard1?:language=en-US&:display_count=n&:origin=viz_share_link)
 
 ## Business Question
 
@@ -39,7 +39,7 @@ Google Merchandise Store의 GA4 이벤트 로그(약 3개월, 일 4천여 명 �
 | 06 | 코호트 리텐션 | 신규 유저 주간 코호트, 누적 리텐션, JOIN·날짜 함수 | [notes](notes/06_cohort_retention.md) · [sql](sql/06_cohort_retention.sql) |
 | 07 | Activation 정의 | 첫날 행동 세그먼트(CASE WHEN)별 30일 리텐션 비교 | [notes](notes/07_activation.md) · [sql](sql/07_activation.sql) |
 | 08 | A/B 테스트 설계 및 검정 | 지표 체계(주·보조·가드레일), 표본 크기 산정, 두 비율 z-검정 | [design](notes/08_ab_test_design.md) · [result](notes/08_ab_test_result.md) · [code](notebooks/08_ab_test_analysis.py) |
-| 09 | 대시보드 및 최종 보고서 | Tableau 대시보드, 보고서 | [report](REPORT.md) · [data](data/) |
+| 09 | 대시보드 및 최종 보고서 | Tableau 대시보드, 보고서 | [dashboard](https://public.tableau.com/views/GA4GrowthFunnelAnalysis/Dashboard1?:language=en-US&:display_count=n&:origin=viz_share_link) · [report](REPORT.md) · [data](data/) |
 
 ## Data
 

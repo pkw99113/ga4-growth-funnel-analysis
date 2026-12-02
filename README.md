@@ -50,7 +50,7 @@ Google Merchandise Store의 GA4 이벤트 로그(약 3개월, 일 4천여 명 �
 | 단위 | 1 row = 1 event (유저의 행동 하나) |
 | 주요 필드 | `user_pseudo_id`, `event_timestamp`, `event_name`, `event_params`, `geo.country`, `device.category`, `traffic_source` |
 
-**한계**: 공개용으로 일부 값이 난독화(obfuscated)되어 있어 절대 수치보다 구간 간 상대 비교에 초점을 둔다. 실험 데이터가 없어 A/B 테스트는 설계와 공개 실험 데이터 기반 검정으로 대체한다.
+**한계**: 공개용으로 일부 값이 난독화(obfuscated)되어 있어 절대 수치보다 구간 간 상대 비교에 초점을 둔다. 원본 데이터에 실험 기록이 없어, A/B 테스트는 설계 후 설계서의 가정으로 생성한 가상 데이터로 분석 절차를 시연한다(실제 실험 결과가 아님).
 
 ## Repository Structure
 
